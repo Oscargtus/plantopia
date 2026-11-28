@@ -1,7 +1,7 @@
 ---
 title: "Casamance: donde el arroz marca el ritmo de la vida"
 categoria: "2"
-autor: autor-1
+autor: autor-3
 imagen: assets/fotos/casamance.jpg
 imagen_alt: Mujeres cosechando arroz en africa de una manera tradicional
 extracto: >-
