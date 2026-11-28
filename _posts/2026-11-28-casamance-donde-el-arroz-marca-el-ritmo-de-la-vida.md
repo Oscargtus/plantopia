@@ -20,7 +20,7 @@ etiquetas:
   - Casamance
   - Cultura djola
   - Arroz
-destacado: true
+destacado: false
 imagen_portada: assets/portadas/casamance.jpg
 ---
 # Este es un titulo 1
