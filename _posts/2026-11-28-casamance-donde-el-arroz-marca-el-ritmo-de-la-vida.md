@@ -25,11 +25,13 @@ imagen_portada: assets/portadas/casamance.jpg
 ---
 En el sur de Senegal, en la región de Casamance, la vida transcurre al ritmo de las estaciones y de las lluvias. Aquí, entre tierras fértiles, ríos y extensos arrozales, el cultivo del arroz forma parte de laesencia de sus comunidades. Especialmente para el pueblo djola, el arroz no es únicamente unalimento básico, sino una forma de vida que conecta a las familias con la tierra, organiza el trabajocomunitario y mantiene vivas las tradiciones transmitidas de generación en generación. Detrás decada cosecha hay esfuerzo, conocimiento ancestral y, sobre todo, el papel imprescindible de lasmujeres, guardianas de una cultura en la que el arroz está presente desde la vida cotidiana hasta lascelebraciones y los rituales más significativos.
 
-**Donde se siembra la cultura djola**
+> En este articulo se habla de un pueblito de por ahi donde siembran arroz. No me explico a veces como funciona eso en el corazon de algunas personas.
+
+### **Donde se siembra la cultura djola**
 
 Senegal es un país situado en África occidental, en la costa atlántica, que limita con Mauritania, Malí, Guinea, Guinea-Bisáu y Gambia. Su sociedad tiene una importante tradición agrícola, siendo la agricultura una de las principales actividades económicas y de subsistencia, junto con la pesca y la ganadería. En el sur del país se encuentra la región de Casamance, caracterizada por su exuberante vegetación, sus ríos y sus fértiles tierras, que favorecen el cultivo de arroz, cacahuetes yotros productos agrícolas. Esta región es también el hogar del pueblo djola (diola), una comunidad con una identidad cultural muy arraigada, que conserva sus tradiciones, su lengua, sus formas deorganización comunitaria, sus rituales y una estrecha relación con la tierra y el cultivo del arroz.
 
-**El arroz, mucho más que un alimento: una identidad**
+### **El arroz, mucho más que un alimento: una identidad**
 
 El cultivo del arroz tiene una importancia fundamental en la región de Casamance, tanto desde el
 
@@ -73,7 +75,7 @@ forma parte de un saber agrícola transmitido de generación en generación, ref
 
 relación de la comunidad con la tierra, los ciclos de la naturaleza y el trabajo colectivo.
 
-**La fuerza de las mujeres djola**
+### **La fuerza de las mujeres djola**
 
 Cabe destacar el papel de las mujeres djola que desempeñan un papel fundamental en la
 
@@ -91,7 +93,7 @@ de su dedicación y trabajo colectivo y la trasmisión de saberes, las mujeres c
 
 vivas las tradiciones y a garantizar la subsistencia de las generaciones presentes y futuras.
 
-**Entre arrozales y tradiciones: el alma de Casamance**
+### **Entre arrozales y tradiciones: el alma de Casamance**
 
 En la cultura djola de Casamance, el arroz trasciende su función como alimento básico y adquiere un profundo
 
