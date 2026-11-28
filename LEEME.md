@@ -201,7 +201,7 @@ Su configuración está en **`.pages.yml`** (en la raíz de esta carpeta).
 - El vídeo (`formato`, `video`) y la galería no salen en el formulario: añádelos tú en el `.md`. Pages CMS los conserva al editar.
 
 **Añadir un autor** (dos sitios):
-1. `_data/autores.yml`: un bloque nuevo con `id` (p. ej. `autor-3`), nombre, bio y foto, como los demás.
+1. `_data/autores.yml`: un bloque nuevo con `id` (p. ej. `autor-3`), nombre, bio y foto, como los demás. Si es solo colaborador/a y no debe salir en el Equipo de "Sobre nosotros", añade `equipo: false` (como Eva Martínez Arnandis, `autor-3`).
 2. `.pages.yml`: en el campo `autor`, añade `- { value: autor-3, label: Nombre visible }` a la lista `values`.
 
 **Añadir una categoría** (dos sitios + una página):

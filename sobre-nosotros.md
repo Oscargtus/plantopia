@@ -31,6 +31,7 @@ Si quieres colaborar con Plantopia, escríbenos a [plantopia.es@gmail.com](mailt
 
 <ul class="equipo">
 {%- for autor in site.data.autores %}
+{%- if autor.equipo == false %}{% continue %}{% endif %}
 	<li id="{{ autor.id }}">
 		<img src="{{ autor.foto }}" alt="" width="135" height="135" loading="lazy" decoding="async">
 		<div>

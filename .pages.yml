@@ -71,6 +71,7 @@ content:
           values:
             - { value: autor-1, label: Oscar A. Rodríguez }
             - { value: autor-2, label: Emac }
+            - { value: autor-3, label: Eva Martínez Arnandis }
 
       - name: imagen
         label: Foto principal

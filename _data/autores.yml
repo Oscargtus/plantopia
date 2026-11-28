@@ -1,5 +1,6 @@
 # Autores y autoras. En cada artículo, "autor:" usa el id de aquí.
 # foto: cuadrada (ideal 270×270). web: opcional.
+# equipo: false → autor/a colaborador/a: firma artículos pero no sale en el Equipo de "Sobre nosotros".
 
 - id: autor-1
   nombre: Oscar A. Rodríguez
@@ -12,3 +13,10 @@
   bio: "Eva María es profesora de Formación Profesional y suma muchos años de experiencia en el aula. Le gusta generar proyectos, y los genera con ganas y buena compañía. Es experta en innovación docente, y en estas páginas comparte lo que va descubriendo en el camino."
   foto: assets/placeholders/IMG-AVATAR-04.jpg
   web: ""
+
+- id: autor-3
+  nombre: Eva Martínez Arnandis
+  bio: "Profesora y activista de la ONG que apoya a las mujeres y los niños en África."
+  foto: assets/autores/eva-martinez-arnandis.jpg
+  web: ""
+  equipo: false
