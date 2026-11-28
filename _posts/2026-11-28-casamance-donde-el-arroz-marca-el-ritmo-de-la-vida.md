@@ -42,6 +42,8 @@ En el sur de Senegal, en la región de Casamance, la vida transcurre al ritmo de
 
 Senegal es un país situado en África occidental, en la costa atlántica, que limita con Mauritania, Malí, Guinea, Guinea-Bisáu y Gambia. Su sociedad tiene una importante tradición agrícola, siendo la agricultura una de las principales actividades económicas y de subsistencia, junto con la pesca y la ganadería. En el sur del país se encuentra la región de Casamance, caracterizada por su exuberante vegetación, sus ríos y sus fértiles tierras, que favorecen el cultivo de arroz, cacahuetes yotros productos agrícolas. Esta región es también el hogar del pueblo djola (diola), una comunidad con una identidad cultural muy arraigada, que conserva sus tradiciones, su lengua, sus formas deorganización comunitaria, sus rituales y una estrecha relación con la tierra y el cultivo del arroz.
 
+en la tierra hay dos cosas que parecen repetirse, uno es que siempre se necesita agua para que las semillas crezcan y luego asi sigue usted escribiendo su articulo y cuando lo tenga le da grabar. cualquier camibo que haga lo podra ver en 1'2 minutos
+
 ### **El arroz, mucho más que un alimento: una identidad**
 
 El cultivo del arroz tiene una importancia fundamental en la región de Casamance, tanto desde el
