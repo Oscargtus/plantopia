@@ -2,7 +2,7 @@
 title: "Casamance: donde el arroz marca el ritmo de la vida"
 categoria: "2"
 autor: autor-1
-imagen: assets/fotos/04b0643b-40a5-42d5-93cc-98ce08e54a3e-2026-11-20.jpeg
+imagen: assets/fotos/casamance.jpg
 imagen_alt: Mujeres cosechando arroz en africa de una manera tradicional
 extracto: >-
   En Casamance, el cultivo del arroz es mucho más que una actividad agrícola:
@@ -20,8 +20,7 @@ etiquetas:
   - Casamance
   - Cultura djola
   - Arroz
-destacado: false
-imagen_portada: assets/portadas/casamance.jpg
+destacado: true
 ---
 # Este es un titulo 1
 
