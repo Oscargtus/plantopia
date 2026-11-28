@@ -23,6 +23,12 @@ etiquetas:
 destacado: true
 imagen_portada: assets/portadas/casamance.jpg
 ---
+# Este es un titulo 1
+
+## este es un titulo 2
+
+### este es un titulo 3
+
 En el sur de Senegal, en la región de Casamance, la vida transcurre al ritmo de las estaciones y de las lluvias. Aquí, entre tierras fértiles, ríos y extensos arrozales, el cultivo del arroz forma parte de laesencia de sus comunidades. Especialmente para el pueblo djola, el arroz no es únicamente unalimento básico, sino una forma de vida que conecta a las familias con la tierra, organiza el trabajocomunitario y mantiene vivas las tradiciones transmitidas de generación en generación. Detrás decada cosecha hay esfuerzo, conocimiento ancestral y, sobre todo, el papel imprescindible de lasmujeres, guardianas de una cultura en la que el arroz está presente desde la vida cotidiana hasta lascelebraciones y los rituales más significativos.
 
 > En este articulo se habla de un pueblito de por ahi donde siembran arroz. No me explico a veces como funciona eso en el corazon de algunas personas.
