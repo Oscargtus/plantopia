@@ -1,0 +1,12 @@
+// Configuración de Cloudflare (Workers & Pages) para publicar Plantopia en plantopia.es.
+// Cloudflare compila la revista con "bundle exec jekyll build" y sirve lo que queda en _site/.
+// No tiene código propio: solo archivos estáticos.
+{
+  "name": "plantopia",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./_site",
+    // Si una dirección no existe, muestra 404.html (la página "Página no encontrada")
+    "not_found_handling": "404-page"
+  }
+}

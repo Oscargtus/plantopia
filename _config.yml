@@ -77,3 +77,4 @@ exclude:
   - LEEME.md
   - IMAGENES.md
   - README.md
+  - wrangler.jsonc
