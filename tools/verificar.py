@@ -12,6 +12,7 @@ Revisa todos los .html y .css del sitio:
     (GitHub Pages distingue "Foto.jpg" de "foto.jpg")
   - que las rutas sean relativas (nada que empiece con "/", "file:", "localhost")
   - que los anclas "#id" apunten a un id que exista en la página destino
+    (salvo sobre-nosotros.html#autor-N de autores con "equipo: false", que no salen en el Equipo)
 Avisa (sin marcar error) de enlaces externos (http/https), para que los revises.
 Termina con código 1 si hay errores.
 """
@@ -25,6 +26,24 @@ PROYECTO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(PROYECTO, "_site")
 SKIP_DIRS = {"scss", "tools", ".git"}
 JS_HASH_OK = {"#"}  # enlaces "#" usados por JavaScript (abrir/cerrar menú lateral)
+
+
+def autores_colaboradores():
+    """ids de _data/autores.yml con "equipo: false": firman artículos pero no salen en el Equipo
+    de Sobre nosotros, así que su enlace sobre-nosotros.html#autor-N no tiene ancla (es a propósito)."""
+    try:
+        texto = open(os.path.join(PROYECTO, "_data", "autores.yml"), encoding="utf-8").read()
+    except FileNotFoundError:
+        return set()
+    ids = set()
+    for bloque in re.split(r"^- ", texto, flags=re.M)[1:]:  # cada "- id: ..." es un autor
+        m = re.search(r"^\s*id:\s*[\"']?([\w-]+)", bloque, re.M)
+        if m and re.search(r"^\s*equipo:\s*false\s*$", bloque, re.M):
+            ids.add(m.group(1))
+    return ids
+
+
+ANCLAS_OK = {("sobre-nosotros.html", i) for i in autores_colaboradores()}
 
 errors, warnings = [], []
 
@@ -106,6 +125,8 @@ def check(ref, base_file, where):
         return
     if os.path.relpath(os.path.normpath(target), SITE).startswith(".."):
         errors.append(f"{where}: apunta fuera de la carpeta del sitio -> {ref}")
+        return
+    if (os.path.basename(target), parts.fragment) in ANCLAS_OK:
         return
     if parts.fragment and target.endswith(".html") and parts.fragment not in page_ids(target):
         errors.append(f"{where}: ancla inexistente -> {ref}")

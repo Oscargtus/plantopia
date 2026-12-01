@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Publica en GitHub todos los cambios de esta carpeta (artículos, fotos, textos…).
-# GitHub Pages vuelve a compilar el sitio en 1–2 minutos.
+# Cloudflare vuelve a compilar el sitio en 1–2 minutos.
 #
 # Uso (desde la carpeta malayerba-jekyll):
 #   ./tools/publicar.sh "Nuevo artículo: la ciudad"
@@ -20,4 +20,4 @@ GH=(-c credential.helper= -c 'credential.helper=!gh auth git-credential')
 # trae primero lo que se haya cambiado en la web de GitHub
 git "${GH[@]}" pull -q --rebase
 git "${GH[@]}" push -q
-echo "Publicado. En 1–2 minutos estará en https://oscargtus.github.io/plantopia/"
+echo "Publicado. En 1–2 minutos estará en https://plantopia.es/"

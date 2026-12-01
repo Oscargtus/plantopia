@@ -3,7 +3,7 @@
 #     los metadatos, incluida la ubicación GPS (tools/reducir-fotos.py).
 #  2. Artículos de _posts: convierte el subrayado de Pages CMS (++texto++) en subrayado real
 #     <u>texto</u>, que Jekyll sí muestra (tools/convertir-subrayado.py).
-# Si cambió algo, lo guarda en un commit y pide que la web se vuelva a compilar.
+# Si cambió algo, lo guarda en un commit (Cloudflare vuelve a compilar la web solo).
 name: Ajustes automáticos
 
 on:
@@ -16,7 +16,6 @@ on:
 
 permissions:
   contents: write   # para guardar los ajustes
-  pages: write      # para pedir que la web se vuelva a compilar
 
 concurrency:
   group: ajustes-automaticos
@@ -55,9 +54,7 @@ jobs:
       - name: Convertir el subrayado de los artículos
         run: xargs -0 -r python tools/convertir-subrayado.py < articulos.bin
 
-      - name: Guardar y volver a compilar la web
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Guardar los ajustes
         run: |
           rm -f fotos.bin articulos.bin
           if [ -z "$(git status --porcelain -- assets/fotos assets/portadas _posts)" ]; then
@@ -70,5 +67,3 @@ jobs:
           git commit -m "Ajustes automáticos (fotos reducidas / subrayado)"
           git pull --rebase
           git push
-          # Un push hecho por esta acción puede no lanzar la compilación de GitHub Pages: se pide aquí.
-          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "No se pudo pedir la compilación; se hará en el próximo cambio."

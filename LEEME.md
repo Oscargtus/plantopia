@@ -1,14 +1,15 @@
 # Plantopia – revista digital (proyecto `malayerba`, versión Jekyll)
 
 La editora es **Plantopia**; cada curso la revista tiene una **edición** (2026-2027: *CES Jaume I de Picassent*).
-El repositorio se llama `Oscargtus/plantopia` y la web está en https://oscargtus.github.io/plantopia/
+El repositorio se llama `Oscargtus/plantopia` y la web está en https://plantopia.es/
+(se publica en Cloudflare; el dominio está comprado en IONOS)
 (antes se llamaba `malayerba`; la carpeta local sigue siendo `malayerba-jekyll`).
 
 Escribes los artículos en **Markdown** (texto simple) y Jekyll arma el sitio completo: portada,
 secciones, archivo, artículos relacionados, buscador, RSS y sitemap.
 El header, el menú, la barra lateral y el pie están en **un solo lugar** (`_includes/`), no copiados en cada página.
 
-- **Para publicar en GitHub Pages no necesitas instalar nada:** GitHub compila el sitio solo cada vez que subes cambios.
+- **Para publicar no necesitas instalar nada:** Cloudflare compila el sitio solo cada vez que subes cambios a GitHub.
 - **En tu Mac**, Ruby y Jekyll (ya instalados) sirven para **ver una vista previa** antes de publicar.
 
 ## Qué hay en esta carpeta
@@ -153,9 +154,12 @@ y que todas las rutas sean relativas. Si algo falla, te dice el archivo y la lí
 
 ## Paso 6. Publicar
 
-### En GitHub Pages (recomendado)
+### En Cloudflare (desde GitHub)
 
-El sitio está publicado en **https://oscargtus.github.io/plantopia/** (repositorio `Oscargtus/plantopia`).
+El sitio está publicado en **https://plantopia.es/** (repositorio `Oscargtus/plantopia`).
+Cloudflare (*Workers & Pages → plantopia*) compila con `bundle exec jekyll build` cada vez que llega un cambio a `main`
+y sirve la carpeta `_site/` según `wrangler.jsonc`. Dominios: `plantopia.es` y `www.plantopia.es`
+(DNS en Cloudflare; el dominio se renueva en IONOS).
 Esta carpeta ya está conectada al repositorio, así que para publicar cambios basta con:
 
 ```bash
@@ -164,7 +168,7 @@ Esta carpeta ya está conectada al repositorio, así que para publicar cambios b
 ```
 
 `publicar.sh` sube todo lo que cambió (artículos, fotos, textos) usando tu sesión de GitHub (`gh`).
-En 1–2 minutos el sitio se actualiza; si algo falla, mira la pestaña *Actions* del repositorio.
+En 1–2 minutos el sitio se actualiza; si algo falla, mira *Deployments* del proyecto `plantopia` en Cloudflare.
 
 **Sin Terminal** (para un cambio puntual): en la web del repositorio entra en la carpeta correspondiente
 (`_posts/`, `assets/fotos/`, `assets/placeholders/`…), usa *Add file → Upload files* y pulsa *Commit changes*.
